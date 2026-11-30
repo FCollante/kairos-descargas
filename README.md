@@ -28,7 +28,11 @@
 
 **Revisas como un coach.** Línea de tiempo con kills, objetivos, peleas y vueltas a base; tu mouse y tus clics dibujados encima del video; notas y dibujos en cualquier momento; clips para mandar al Discord.
 
-**Ves cómo vas.** Tendencias de tus últimas partidas: qué error se repite, tu CS, tus muertes, tu liga. Una meta por partida para trabajar una cosa a la vez.
+**Ves dónde pasó.** Un mapa con tu recorrido minuto a minuto, dónde mataste y dónde moriste, tus wards ubicados con el minimapa del video y el camino del jungla rival.
+
+**Te comparas con tu rival.** Con los datos oficiales de Riot: tú contra quien jugó tu misma línea (muertes, CS a los 10, kills en solitario, placas, daño, visión, habilidades acertadas y esquivadas), los wards rivales que rompiste y por dónde empezó y cuántas veces te visitó el jungla rival.
+
+**Ves cómo vas.** Tendencias de tus últimas partidas, también las que jugaste sin grabar: qué error se repite, tu CS, tus muertes, tu liga. Una meta por partida para trabajar una cosa a la vez.
 
 <table>
   <tr>
@@ -41,15 +45,37 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="50%"><img src="docs/shot-mapa.webp" alt="Mapa con el recorrido, las muertes, los wards y el jungla rival"></td>
+    <td width="50%"><img src="docs/shot-rival.webp" alt="Tú contra tu rival de línea"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Tu recorrido, tus wards y el jungla rival</sub></td>
+    <td align="center"><sub>Tú contra tu rival, con los datos de Riot</sub></td>
+  </tr>
+</table>
+
 ## No arriesga tu cuenta
 
 Kairos mira el juego **solo desde afuera**, igual que un programa para grabar la pantalla:
 
 - usa la API en vivo que el propio cliente de Riot abre durante la partida;
+- le pide al cliente de LoL, solo para leer, tu historial y el detalle de tus partidas;
 - graba la ventana del juego con las herramientas de Windows;
 - no lee ni escribe la memoria del juego, no se inyecta, no dibuja encima, no manda teclas ni clics y no acepta partidas por ti.
 
-Tus grabaciones quedan en tu PC, en `Videos/Kairos`. No hay cuenta ni servidor nuestro.
+Tus grabaciones quedan en tu PC, en `Videos/Kairos`, y nunca se suben a ningún lado. No hay que crear cuenta.
+
+## Datos de Riot
+
+Lo de tu rival, el jungla rival, los wards rotos y las partidas que no grabaste sale de la API oficial de Riot. Por ahora es para un grupo cerrado: la clave de Riot que usamos es personal y no da para más.
+
+- Si estás en el grupo, no tienes que hacer nada: Kairos saca tu Riot ID del cliente de LoL.
+- Si te pasaron un **código de invitación**, pégalo en **Ajustes → Datos de Riot**.
+- Sin eso, todo lo demás funciona igual.
+
+Para pedirle esos datos a Riot, Kairos manda tu Riot ID y el número de la partida a un servidor nuestro, que es el que guarda la clave. El servidor solo te entrega partidas en las que jugaste, sin los nombres ni las cuentas de los demás jugadores, y no guarda tu IP.
 
 ## Instalar
 
@@ -97,9 +123,9 @@ En el resumen de cada partida hay un botón que le pide a Claude un análisis es
 <details>
 <summary><b>English</b></summary>
 
-Kairos records your League of Legends games automatically and helps you review them: a list of mistakes with the exact minute and what to do instead, a timeline of kills, objectives and fights, your mouse trail drawn over the video, notes, clips and trends across games. The app is available in Spanish and English (flag in the top bar).
+Kairos records your League of Legends games automatically and helps you review them: a list of mistakes with the exact minute and what to do instead, a timeline of kills, objectives and fights, a map with your path, deaths, wards and the enemy jungler, your mouse trail drawn over the video, notes, clips and trends across games. With Riot's official data it also compares you with your lane opponent and fills your trends with games you didn't record (for now only for a small invite-only group; enter your code in Settings → Riot data). The app is available in Spanish and English (flag in the top bar).
 
-It only watches the game from the outside — Riot's live client API and Windows screen capture. It never reads or writes game memory, injects anything, draws over the game or sends input, so it doesn't put your account at risk.
+It only watches the game from the outside — Riot's live client API, read-only requests to the League client and Windows screen capture. Your recordings never leave your PC. It never reads or writes game memory, injects anything, draws over the game or sends input, so it doesn't put your account at risk.
 
 **Windows:** download [Kairos-Windows.exe](https://github.com/FCollante/kairos-descargas/releases/latest/download/Kairos-Windows.exe). If SmartScreen says "Windows protected your PC", click **More info → Run anyway** (the installer isn't code-signed yet). **Mac** builds exist but are untested.
 
