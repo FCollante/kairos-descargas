@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FCollante/kairos-descargas/releases/latest"><img src="https://img.shields.io/github/v/release/FCollante/kairos-descargas?label=versi%C3%B3n&color=ffc928&labelColor=121727&style=flat-square" alt="Versión"></a>
-  <img src="https://img.shields.io/badge/precio-gratis-3f9bff?labelColor=121727&style=flat-square" alt="Gratis">
-  <img src="https://img.shields.io/badge/actualizaci%C3%B3n-con%20un%20clic-3ad08f?labelColor=121727&style=flat-square" alt="Actualización con un clic">
+  <a href="https://github.com/FCollante/kairos-descargas/releases/latest"><img src="https://img.shields.io/github/v/release/FCollante/kairos-descargas?label=versi%C3%B3n&color=ffc928&labelColor=0d1260&style=flat-square" alt="Versión"></a>
+  <img src="https://img.shields.io/badge/precio-gratis-4460f4?labelColor=0d1260&style=flat-square" alt="Gratis">
+  <img src="https://img.shields.io/badge/actualizaci%C3%B3n-con%20un%20clic-ffc928?labelColor=0d1260&style=flat-square" alt="Actualización con un clic">
 </p>
 
 <br>
@@ -24,37 +24,36 @@
 
 **Graba solo.** Abres Kairos una vez y queda en la bandeja. Cuando entras a la selección de campeón empieza a grabar, y al terminar la partida guarda el video. Si alguien dodgea, lo descarta.
 
-**Te dice en qué fallaste.** Cada partida trae una lista de errores con el minuto exacto, por qué fue un error y qué hacer distinto: morir con oro sin gastar, morir con Destello disponible, morir en la jungla rival, morir justo antes de un objetivo. Un clic y el video salta a ese momento.
+**Te dice en qué fallaste.** Cada partida trae una lista de errores con el minuto exacto, por qué fue un error y qué hacer distinto: pelear con menos gente que el rival, que te atrapen solo, seguir en el mapa casi sin vida, ceder un objetivo sin sacar nada a cambio. Marca decisiones, no resultados: una muerte que salió a cuenta no es un error. Un clic y el video salta a ese momento.
 
-**Revisas como un coach.** Línea de tiempo con kills, objetivos, peleas y vueltas a base; tu mouse y tus clics dibujados encima del video; notas y dibujos en cualquier momento; clips para mandar al Discord.
+**Revisas como un coach.** La línea de tiempo muestra el oro de tu equipo como una veta que sube y baja, con las kills, objetivos, peleas y vueltas a base encima. Además, tu mouse y tus clics dibujados encima del video; notas y dibujos en cualquier momento; clips para mandar al Discord.
 
-**Ves dónde pasó.** Un mapa con tu recorrido minuto a minuto, dónde mataste y dónde moriste, tus wards ubicados con el minimapa del video y el camino del jungla rival.
+**Ves dónde pasó.** Un mapa con los diez jugadores segundo a segundo, leído del minimapa de tu propia grabación: tu equipo siempre y los rivales mientras tu equipo los veía. También tus wards, tus muertes y la ruta de los dos junglas.
 
 **Te comparas con tu rival.** Con los datos oficiales de Riot: tú contra quien jugó tu misma línea (muertes, CS a los 10, kills en solitario, placas, daño, visión, habilidades acertadas y esquivadas), los wards rivales que rompiste y por dónde empezó y cuántas veces te visitó el jungla rival.
 
-**Ves cómo vas.** Tendencias de tus últimas partidas, también las que jugaste sin grabar: qué error se repite, tu CS, tus muertes, tu liga. Una meta por partida para trabajar una cosa a la vez.
+**Ves cómo vas.** Tendencias de tus últimas partidas, también las que jugaste sin grabar: qué error se repite, tu CS, tus muertes y tu liga en solo/dúo y en flexible. Una meta por partida para trabajar una cosa a la vez.
+
+<p align="center">
+  <img src="docs/shot-visor.webp" alt="El visor: errores a la izquierda, el video y la línea de tiempo abajo" width="100%">
+</p>
 
 <table>
   <tr>
-    <td width="40%"><img src="docs/shot-errores.webp" alt="Lista de errores de una partida"></td>
-    <td width="60%"><img src="docs/shot-tendencias.webp" alt="Tendencias de las últimas partidas"></td>
+    <td width="38%"><img src="docs/shot-errores.webp" alt="Un error abierto, con su porqué y qué cambiar"></td>
+    <td width="62%"><img src="docs/shot-mapa.webp" alt="Mapa con los diez jugadores en un segundo de la partida"></td>
   </tr>
   <tr>
     <td align="center"><sub>Cada error con su porqué y qué cambiar</sub></td>
-    <td align="center"><sub>Lo que se repite, partida a partida</sub></td>
+    <td align="center"><sub>Dónde estaba cada uno, segundo a segundo</sub></td>
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/shot-mapa.webp" alt="Mapa con el recorrido, las muertes, los wards y el jungla rival"></td>
-    <td width="50%"><img src="docs/shot-rival.webp" alt="Tú contra tu rival de línea"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Tu recorrido, tus wards y el jungla rival</sub></td>
-    <td align="center"><sub>Tú contra tu rival, con los datos de Riot</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/shot-tendencias.webp" alt="Tendencias de las últimas partidas" width="100%">
+</p>
+
+<p align="center"><sub>Las partidas y la liga de estas capturas son de ejemplo.</sub></p>
 
 ## No arriesga tu cuenta
 
@@ -95,7 +94,7 @@ En Mac todavía graba la pantalla entera (no solo el juego), sin el audio del si
 
 ### Actualizaciones
 
-Cuando sale una versión nueva, Kairos te avisa en la pantalla principal y se instala con un clic.
+Cuando sale una versión nueva, Kairos te avisa en la pantalla principal y se instala con un clic, en su propia ventana y mostrando el avance.
 
 ## Análisis con IA (opcional)
 
@@ -114,6 +113,7 @@ En el resumen de cada partida hay un botón que le pide a Claude un análisis es
 | Z | Deshacer el último trazo |
 | N | Nota en este momento |
 | T / C | Mostrar u ocultar el rastro del mouse / los clics |
+| G | El mapa en grande |
 | I / O | Inicio y final de un clip |
 | M / F | Silenciar / pantalla completa |
 | F8 | Mientras juegas: marcar un momento para revisarlo después |
@@ -123,7 +123,7 @@ En el resumen de cada partida hay un botón que le pide a Claude un análisis es
 <details>
 <summary><b>English</b></summary>
 
-Kairos records your League of Legends games automatically and helps you review them: a list of mistakes with the exact minute and what to do instead, a timeline of kills, objectives and fights, a map with your path, deaths, wards and the enemy jungler, your mouse trail drawn over the video, notes, clips and trends across games. With Riot's official data it also compares you with your lane opponent and fills your trends with games you didn't record (for now only for a small invite-only group; enter your code in Settings → Riot data). The app is available in Spanish and English (flag in the top bar).
+Kairos records your League of Legends games automatically and helps you review them: a list of mistakes (decisions, not results) with the exact minute and what to do instead, a timeline with your team's gold, kills, objectives and fights, a map of all ten players second by second read from the minimap in your own recording, your mouse trail drawn over the video, notes, clips and trends across games. With Riot's official data it also compares you with your lane opponent and fills your trends with games you didn't record (for now only for a small invite-only group; enter your code in Settings → Riot data). The app is available in Spanish and English (flag in the top bar).
 
 It only watches the game from the outside — Riot's live client API, read-only requests to the League client and Windows screen capture. Your recordings never leave your PC. It never reads or writes game memory, injects anything, draws over the game or sends input, so it doesn't put your account at risk.
 
